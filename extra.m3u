@@ -1,0 +1,37 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="RomanzaPlusAfrica.ke" group-title="African TV (English)",Romanza+ Africa (Telenovelas in English)
+https://origin3.afxp.telemedia.co.za/PremiumFree/romanza/playlist.m3u8
+#EXTINF:-1 tvg-id="AfriwoodSeries.za" group-title="African TV (English)",Afriwood Series
+https://origin3.afxp.telemedia.co.za/PremiumFree/afriwoodseries/playlist.m3u8
+#EXTINF:-1 tvg-id="AfriwoodBlockbuster.za" group-title="African TV (English)",Afriwood Blockbuster
+https://origin3.afxp.telemedia.co.za/PremiumFree/afriwoodbb/playlist.m3u8
+#EXTINF:-1 tvg-id="BongoTV.za" group-title="African TV (English)",Bongo TV
+https://origin3.afxp.telemedia.co.za/PremiumFree/bongotv/playlist.m3u8
+#EXTINF:-1 tvg-id="Diva.za" group-title="African TV (English)",Diva
+https://origin3.afxp.telemedia.co.za/PremiumFree/diva/playlist.m3u8
+#EXTINF:-1 tvg-id="Fresh.za" group-title="African TV (English)",Fresh
+https://origin3.afxp.telemedia.co.za/PremiumFree/freshtv/playlist.m3u8
+#EXTINF:-1 tvg-id="LOLAfrica.za" group-title="African TV (English)",LOL Africa (Comedy)
+https://origin3.afxp.telemedia.co.za/PremiumFree/lol/playlist.m3u8
+#EXTINF:-1 tvg-id="Limelight.za" group-title="African TV (English)",Limelight
+https://origin3.afxp.telemedia.co.za/PremiumFree/limelight/playlist.m3u8
+#EXTINF:-1 tvg-id="Pulse.za" group-title="African TV (English)",Pulse
+https://origin3.afxp.telemedia.co.za/PremiumFree/pulse/playlist.m3u8
+#EXTINF:-1 tvg-id="TrueAfrican.za" group-title="African TV (English)",True African
+https://origin3.afxp.telemedia.co.za/PremiumFree/trueafrican/playlist.m3u8
+#EXTINF:-1 tvg-id="Trigger.za" group-title="African TV (English)",Trigger
+https://origin2.afxp.telemedia.co.za/abr/trigger/playlist.m3u8
+#EXTINF:-1 tvg-id="CrimeandEvidence.za" group-title="African TV (English)",Crime and Evidence
+https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8
+#EXTINF:-1 tvg-id="Kiddiwinks.za" group-title="African TV (English)",Kiddiwinks (Kids)
+https://origin3.afxp.telemedia.co.za/PremiumFree/kiddiwinks/playlist.m3u8
+#EXTINF:-1 tvg-id="LifeTV.za" group-title="African TV (English)",Life TV
+https://origin3.afxp.telemedia.co.za/PremiumFree/lifetv/playlist.m3u8
+#EXTINF:-1 tvg-id="SportsConnect.za" group-title="African TV (English)",Sports Connect
+https://origin3.afxp.telemedia.co.za/PremiumFree/sportsconnect/playlist.m3u8
+#EXTINF:-1 tvg-id="FightNight.za" group-title="African TV (English)",Fight Night
+https://origin3.afxp.telemedia.co.za/PremiumFree/fightnight/playlist.m3u8
+#EXTINF:-1 tvg-id="RPM.za" group-title="African TV (English)",RPM (Motors)
+https://origin3.afxp.telemedia.co.za/PremiumFree/rpm/playlist.m3u8
+#EXTINF:-1 tvg-id="GospelLifeTV.us" group-title="Christian TV",Gospel Life (AfricaXP)
+https://origin3.afxp.telemedia.co.za/PremiumFree/gospellife/playlist.m3u8
